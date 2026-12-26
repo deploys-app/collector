@@ -1,6 +1,6 @@
 module github.com/deploys-app/collector
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/acoshift/configfile v1.9.0
